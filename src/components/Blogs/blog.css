@@ -1,0 +1,102 @@
+/* Blog page wrapper */
+.blog-page {
+  background: linear-gradient(180deg, #121212, #1b1b1b); /* dark background */
+  color: #000000;
+  padding: 3rem 1rem;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Section heading */
+.section-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #9b59b6; /* purple accent like App-link */
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Card base */
+.blog-card {
+    max-height: 650px;
+  background: transparent !important;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 3px 3px 2px rgba(145, 77, 161, 0.459) !important;
+  opacity: 0.9 !important;
+  transition: all 0.5s ease 0s !important;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+/* Image wrapper */
+.card-img-wrap {
+  width: 100%;
+  overflow: hidden;
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img-wrap img,
+.card-img-wrap .card-img {
+  max-width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.blog-card:hover .card-img-wrap img {
+  transform: scale(1.05); /* subtle zoom on hover */
+}
+
+/* Card content */
+.blog-card .card-body {
+  padding: 1rem 1.5rem;
+}
+
+.blog-card .card-title {
+  color: #6c63ff; /* blue-purple gradient accent */
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.blog-card .card-text {
+  color: #d0d0d0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Button */
+.blog-card .btn-primary {
+  background: linear-gradient(90deg,#6c63ff,#9b59b6);
+  border: none;
+  box-shadow: 0 6px 18px rgba(107,99,255,0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-card .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(107,99,255,0.35);
+}
+
+/* Hover effect for card */
+.blog-card:hover {
+  transform: scale(1.02) !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 4px 5px rgba(129, 72, 144, 0.561) !important;
+}
+
+/* Responsive: reduce image height on small devices */
+@media (max-width: 576px) {
+  .card-img-wrap {
+    height: 160px;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+  }
+}
