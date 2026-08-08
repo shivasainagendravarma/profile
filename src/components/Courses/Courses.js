@@ -2,8 +2,6 @@ import React, { useState } from "react";
 import { Container, Row, Col, Card, Button, Modal } from "react-bootstrap";
 import Particle from "../Particle";
 
-const courseVideo = require("../../Assets/vdo.mp4");
-
 function Courses() {
   const [showVideo, setShowVideo] = useState(false);
 
@@ -71,13 +69,11 @@ function Courses() {
           <Modal.Title>MERN Stack Course Preview</Modal.Title>
         </Modal.Header>
         <Modal.Body>
-          <video
-            className="course-video"
-            src={courseVideo}
-            controls
-            autoPlay
-            playsInline
-          />
+          <div className="course-preview-placeholder">
+            <p style={{ color: "white", textAlign: "center", margin: 0 }}>
+              Preview coming soon.
+            </p>
+          </div>
         </Modal.Body>
       </Modal>
     </Container>
